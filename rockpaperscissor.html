@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CART</title>
+    <link rel="stylesheet" href="rockpaperscissor.css"> 
+  </head>
+  <body>
+    <p class="title"> Rock Paper Scissor</p>
+
+    <button onclick="
+      /*  const randomNum = Math.random();
+
+        let compMove = '';
+
+        if(randomNum < 0.33){
+          compMove ='Rock';
+        }else if(randomNum < 0.66){
+          compMove = 'Paper';
+        }else{
+          compMove = 'Scissor';
+        } 
+        const compMove = pickComputerMove();
+
+        let result = '';
+
+        if(compMove === 'Rock'){
+            result = 'Tie';
+        }else if (compMove === 'Paper'){
+            result = 'You Lose';
+        }else{
+            result = 'You Win';
+        }
+
+        alert(`You picked rock. Computer picked ${compMove}. You ${result}`);  */
+        playGame('Rock');"  class="moveButton"> 
+        <img src="rock-emoji.png" class="moveIcon"> </button>
+
+    <button onclick="
+        /*const randomNum2 = Math.random();
+
+        let compMove2 = '';
+
+        if(randomNum2 < 0.33){
+          compMove2 ='Rock';
+        }else if(randomNum2 < 0.66){
+          compMove2 = 'Paper';
+        }else{
+          compMove2 = 'Scissor';
+        } 
+        const compMove2 = pickComputerMove();
+        let result2 = '';
+      
+
+        if(compMove2 === 'Rock'){
+            result2 = 'You win';
+        }else if (compMove2 === 'Paper'){
+            result2 = 'Tie';
+        }else{
+            result2 = 'You Loose';
+        }
+
+        alert(`You picked paper. Computer picked ${compMove2}. You ${result2}`);  */
+        playGame('Paper');"  class="moveButton"> 
+        <img src="paper-emoji.png"  class="moveIcon"></button>
+    
+    <button onclick="
+
+        /*const randomNum3 = Math.random();
+
+        let compMove3 = '';
+
+        if(randomNum3 < 0.33){
+          compMove3 ='Rock';
+        }else if(randomNum3 < 0.66){
+          compMove3 = 'Paper';
+        }else{
+          compMove3 = 'Scissor';
+        }
+        const compMove3 = pickComputerMove();
+
+        let result3 = '';
+
+        if(compMove3 === 'Rock'){
+            result3 = 'You Lose';
+        }else if (compMove3 === 'Paper'){
+            result3 = 'You Win';
+        }else{
+            result3 = 'Tie';
+        }
+
+        alert(`You picked scissor. Computer picked ${compMove3}. You ${result3}`); */
+        playGame('Scissor');"  class="moveButton"> 
+        <img src="scissor-emoji.png"  class="moveIcon"> </button>
+
+    <p class="js-result"></p>
+    <p class="js-moves"></p>
+    <p class="js-score"> </p>
+
+    <button class = "reset-button " onclick="
+      score.wins = 0;
+      score.Loss = 0;
+      score.Ties = 0;
+      localStorage.removeItem('score');
+      updateScoreElement();
+    ">Reset Score</button>
+
+    <button class="auto-button" onclick="
+    autoplay();
+    "> Auto play </button>
+    
+   <script src="rockpaperscissor.js"> </script>
+
+  </body>
+</html>
